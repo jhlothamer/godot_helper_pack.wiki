@@ -34,6 +34,7 @@ This ReferenceRect node defines the area nodes are randomly placed in. As a Refe
 - **Num Samples Before Rejection** - The number of times an attempt to place an item about a spawn point is made before rejecting the spawn point for further consideration. This is used to speed up the placement.
 - **Allow Layer Objects To Overlap** - Flag that causes the object overlap check to be skipped.
 - **Allow Runtime Population** - Flag that allows random placement to occur during runtime. If flag is not set then the layer nodes are freed on startup.
+- **Duplicate Nodes Limit** - Limit on number of nodes created by duplicating layer nodes.  This is to prevent too many nodes being introduced into a scene which would cause performance and other problems.  As soon as the final node count is found to be more than this limit, the distibution process is stopped and no new nodes are added to the scene.
 - **Populate Area Now** - A pseudo property. Clicking it causes the distribution area to be populated in the editor.
 - **Clear Area Now** - A pseudo property. Clicking it causes the distribution area to be cleared in the editor.
 

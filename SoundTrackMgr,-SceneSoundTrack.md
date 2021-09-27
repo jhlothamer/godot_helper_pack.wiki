@@ -12,3 +12,16 @@ To use these nodes:
 8. Lastly, add the new scene (created in step 1) underthe AutoLoad tab in Project Settings.
 
 The SceneSoundTrack node has one property not discussed so far.  It's called Startup.  If checked the audio streams will automatically play when the game starts.  In this case no scene needs to be added to the Scenes array.
+
+For those who are more visual your SoundTrackMgr scene node tree will look like the following.
+
+* SoundTrackMgr
+* * TitleSceneSoundTrack  (Note: don't forget to set the Scenes array or check Startup)
+* * * TitleMusicAudioStreamPlayer
+* * CreditsSceneSoundTrack  (Note: don't forget to set the Scenes array or check Startup)
+* * * CreditsMusicAudioStreamPlayer
+* * LevelSceneSoundTrack  (Note: don't forget to set the Scenes array or check Startup)
+* * * LevelMusicAudioStreamPlayer
+
+
+

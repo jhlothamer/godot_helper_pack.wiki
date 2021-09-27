@@ -1,5 +1,3 @@
-# RandomDistributionArea, RandomDistributionAreaLayer
-
 These two classes act together to randomly place clones or instances of nodes into a scene. This can be done in the editor and the results saved as part of the scene or can be done at runtime.
 
 ## Usage

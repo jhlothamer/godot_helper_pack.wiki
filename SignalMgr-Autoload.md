@@ -1,3 +1,4 @@
+## Overview
 This autoload allows for the registration of publishers and subscribers of signals.  This alleviates the issue of getting a reference to a node or object in your game in order to connect a function to one of its signals.  This is particularly handy for dynamically created game objects.
 
 ## Sample Usage

@@ -1,0 +1,2 @@
+# Overview
+This autoload monitors the Blocking Global Color setting (Project Settings -> Godot Helper Pack -> Blocking Global Color) and updates all BlockingBlock2D nodes currently loaded in the editor.

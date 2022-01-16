@@ -18,3 +18,4 @@
 - - [SoundTrackMgr](https://github.com/jhlothamer/godot_helper_pack/wiki/SoundTrackMgr,-SceneSoundTrack)
 - AI
 - - [State Machine, State](https://github.com/jhlothamer/godot_helper_pack/wiki/StateMachine,-State)
+- [Utilities](https://github.com/jhlothamer/godot_helper_pack/wiki/Utilities)

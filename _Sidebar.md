@@ -1,4 +1,5 @@
 - [Home](https://github.com/jhlothamer/godot_helper_pack/wiki)
+- [Settings](https://github.com/jhlothamer/godot_helper_pack/wiki/Godot-Helper-Pack-Project-Settings)
 - [Autoloads](https://github.com/jhlothamer/godot_helper_pack/wiki/Autoloads)
 - - [Globals](https://github.com/jhlothamer/godot_helper_pack/wiki/Globals-Autoload)
 - - [SignalMgr](https://github.com/jhlothamer/godot_helper_pack/wiki/SignalMgr-Autoload)

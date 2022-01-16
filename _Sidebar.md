@@ -1,5 +1,5 @@
 - [Home](https://github.com/jhlothamer/godot_helper_pack/wiki)
-- Autoloads
+- [Autoloads](https://github.com/jhlothamer/godot_helper_pack/wiki/Autoloads)
 - - [Globals](https://github.com/jhlothamer/godot_helper_pack/wiki/Globals-Autoload)
 - - [SignalMgr](https://github.com/jhlothamer/godot_helper_pack/wiki/SignalMgr-Autoload)
 - - [ServiceMgr](https://github.com/jhlothamer/godot_helper_pack/wiki/ServiceMgr-Autoload)

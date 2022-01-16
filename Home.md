@@ -26,7 +26,7 @@ The Godot Helper Pack contains the following:
 - **ShapeDraw2D** - When added as a child to 2D collision node, draws that shape. Useful for prototyping. Handles the following node classes:
 - - CollisionShape2D
 - - CollisionPolygon2D
-- **[RandomDistributionArea, RandomDistributionAreaLayer](https://github.com/jhlothamer/godot_helper_pack/wiki/RandomDistributionArea,-RandomDistributionAreaLayer)** - used for cloning sub-nodes as children of a target node using Poisson disk sampling. Can handle layering.
+- **RandomDistributionArea, RandomDistributionAreaLayer** - used for cloning sub-nodes as children of a target node using Poisson disk sampling. Can handle layering.
 - **SoundTrackMgr/SceneSoundTrack** - Have soundtrack music play without interruption in multiple scenes
 - **StateMachine/State** - node based state machine
 - **Many utility classes**

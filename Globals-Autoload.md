@@ -3,15 +3,15 @@ This autoload allows for the storing and retrieving of data by a key.  This data
 
 ## Sample Usage
 
-    Globals.set("key", "value")
-    var value = Globals.get("key")
+    Globals.set_value("key", "value")
+    var value = Globals.get_value("key")
 
 ## Functions
 
-### set(key, value)
+### set_value(key, value)
 Adds or replaces a value in the global dictionary.
 
-### get(key)
+### get_value(key)
 Retrieves a value from the global dictionary.  If not found, return value is null.
 
 ### erase(key)

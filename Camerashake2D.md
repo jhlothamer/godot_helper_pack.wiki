@@ -1,8 +1,8 @@
 # Overview
 This node shakes its parent Camera2D. To use the CameraShake2D, first obtain a reference it with ServiceMgr autoload and call the shake_camera() function.
 
-var camera_shake: CameraShake2D = ServiceMgr.get_service(CameraShake2D)
-camera_shake.shake_camera(0, 1.0, 10.0)
+    var camera_shake: CameraShake2D = ServiceMgr.get_service(CameraShake2D)
+    camera_shake.shake_camera(0, 1.0, 10.0)
 
 The parameters of the shake_camera() function are described below.
 

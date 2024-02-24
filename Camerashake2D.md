@@ -8,12 +8,12 @@ The parameters of the shake_camera() function are described below.
 
 
 ## Properties
-### Use Simplex Noise
-Flag indicating if simplex noise should be used. This is to smooth out the shake motion. This flag is set by default. If not set, then shake motion will be governed by random functions.
-### SimplexNoiseSpeed
-The speed of change for the simplex noise input.
+### Noise Speed Factor
+The speed of change for the noise input.  Used to advance through noise values.
 ### Max Rotation Degrees
 Maximum rotation applied to camera during shake. Default is zero, meaning by default no rotation occurs.
+### Noise
+Used for computing locations to move camera to to produce shaking.  This smooths out the shaking effect.  If not supplied, the locations are generated randomly.
 ## Functions
 ### shake_camera(priority: int, duration_seconds: float, amount_pixels: float)
-Starts the camera shaking for the given duration and amount if the priority is greater than any currently running camera shake.
+Starts the camera shaking for the given duration and amount if the priority is greater than the currently running camera shake.

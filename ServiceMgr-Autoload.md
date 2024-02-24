@@ -11,19 +11,26 @@ In this sample usage the HUD has a function "show_message" that shows a message 
 
 ## HUD Scene
 
-The HUD will need to register itself as a service, using it's class (or class script - see below) as a registration key.
+The HUD will need to register itself as a service, using it's class as a registration key.
 
     class_name HUD
     extends CanvasLayer
     
     func _enter_tree():
-        ServiceMgr.register_service(get_script(), self)
+        ServiceMgr.register_service(HUD, self)
     
     func show_message(msg):
         # show message in UI
 
+Note that in Godot 3.x, we could not use the class name of a script in that same script.  So, for code that was originally written in Godot 3.x, you will see the get_script() function call instead.  This is equivalent to the better looking Godot 4.x syntax.  This is mentioned in case you see this in existing documentation/code examples/unit tests using get_script() instead.
 
-In the example above, the script from the get_script() function is used rather than the class HUD. For Godot 3.x, the class of a script cannot be referenced in that script. Luckily the GDScript object returned by get_script() is the same as using the class itself in this case. Note that in Godot 4.x this class reference limitation appears to be removed.
+    #how register_service() had to be done in Godot 3.x
+    class_name HUD
+    extends CanvasLayer
+    
+    func _enter_tree():
+        #use get_script() instead of HUD class name
+        ServiceMgr.register_service(get_script(), self)
 
 
 ### Door Scene
@@ -44,15 +51,15 @@ Here we see something nice about using services: the option to gracefully degrad
 
 ## Functions
 
-### register_service(service_script, implementation, optional_name="")
+### register_service(class, implementation, optional_name="")
 Registers a service implementation. The implementation can be "named", meaning that you can provide different flavors or strategies of a service.
 
 
-### get_service(service_script, optional_name="")
+### get_service(class, optional_name="")
 Gets a reference to the service or null if one is not registered.
 
 
-### unregister_service(service_script, optional_name="")
+### unregister_service(class, optional_name="")
 Remove a service from registration.
 
 If the publisher/subscriber is a Node, then calling unregister_service is not necessary. Once the node has left the scene tree, it will be automatically unregistered.

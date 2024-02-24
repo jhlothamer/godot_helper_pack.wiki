@@ -7,8 +7,8 @@ To get a reference to this service you can use the ServiceMgr autoload.
 
 ## Properties
 ### Limit Reference Rect
-Set this propety to a node (NodePath) to a ReferenceRect.
+A ReferenceRect node that defines the limit rectangle.  This is used to set the parent Camera2D's limits when the scene is loaded.
 
 ## Functions
 ### limit_camera(limit_rect: Rect2)
-Sets the limit properties of the parent Camera2D.
+Sets the limit properties of the parent Camera2D.  Use this function to set the limit after the scene has already loaded.

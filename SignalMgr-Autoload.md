@@ -2,7 +2,7 @@
 This autoload allows for the registration of publishers and subscribers of signals.  This alleviates the issue of getting a reference to a node or object in your game in order to connect a function to one of its signals.  This is particularly handy for dynamically created game objects.
 
 ## Sample Usage
-In this sample usage we have an enemy scene that needs to let the score counter know that it has died.  The score counter will then add points to the players score.  The enemies are dynamically spawned during the game, while the score counter is a UI element inside the game's HUD.
+In this sample usage we have an enemy scene that needs to let the score counter know that it has died.  The score counter will then add points to the player's score.  The enemies are dynamically spawned during the game, while the score counter is a UI element inside the game's HUD.
 
 ### Enemy Scene
 In the enemy scene's script it needs to register itself as a publisher of a signal as follows.

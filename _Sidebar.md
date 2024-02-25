@@ -14,7 +14,7 @@
 - - [BlockingBlock2D](https://github.com/jhlothamer/godot_helper_pack/wiki/BlockingBlock2D)
 - - [Circle2D](https://github.com/jhlothamer/godot_helper_pack/wiki/Circle2D)
 - - [Mover2D](https://github.com/jhlothamer/godot_helper_pack/wiki/Mover2D)
-- - [ShapeDraw2D](https://github.com/jhlothamer/godot_helper_pack/wiki/Shape2DUtil)
+- - [ShapeDraw2D](https://github.com/jhlothamer/godot_helper_pack/wiki/ShapeDraw2D)
 - Audio
 - - [SoundTrackMgr](https://github.com/jhlothamer/godot_helper_pack/wiki/SoundTrackMgr,-SceneSoundTrack)
 - AI

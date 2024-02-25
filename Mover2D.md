@@ -1,7 +1,7 @@
 # Overview
-This node moves it's parent node.  It's meant for quick experiments.
+This node moves it's parent node.  It's meant for quick experiments and prototyping.
 
-Note that collisions are not honored since this node updates the parent's global_position property.
+If the parent is a CharacterBody2D, then the move_and_slide() method is used for movement.  Otherwise the parent's position is updated directly.
 
 ## Properties
 

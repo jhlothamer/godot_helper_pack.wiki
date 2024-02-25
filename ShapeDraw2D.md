@@ -1,5 +1,5 @@
 ## Overview
-The ShapeDraw2D node draws the shape of any CollisionShape2D or CollisionPolygon2D that it's a child of.  It does this both in the editor as well as when your game is running.  It is meant to help with prototyping when you want to see your collision shapes and you don't yet have art for your game.
+The ShapeDraw2D node draws the shape of a parent CollisionShape2D or CollisionPolygon2D.  It does this both in the editor as well as when your game is running.  It is meant to help with prototyping when you want to see your collision shapes and you don't yet have art for your game.
 
 ### Why Not Just Rely On the "Visible Collision Shapes" Option?
 In the Godot Engine editor, under the Debug menu, there's an option called "Visible Collision Shapes".  Whenever this is checked, you will see the collision shapes drawn when the game runs.  Shapes are drawn in a partially transparent shade of blue, but you can change this in the Project Settings.  (See Project Settings -> Debug -> Shapes -> Shape Color)
@@ -14,7 +14,7 @@ This makes the ShapeDraw2D node redundant.  And if that's all you need, then it 
 
 
 ## Usage
-To use the ShapeDraw2D, just add it as a child to any CollisionShape2D or CollsionPolygon2D.  You can set it's color or texture.  If the shape for a CollisionShape2D is a RectangleShape2D, then you can treat the texture as a nine patch rectangle texture.  Otherwise you'll have to option to set the texture offset and scale.  Of course, for shapes with no area (ray, line, segment) the texture will be ignored.
+To use the ShapeDraw2D, just add it as a child to any CollisionShape2D or CollsionPolygon2D.  You can set it's color or texture.  If the shape for a CollisionShape2D is a RectangleShape2D, then you can treat the texture as a nine patch rectangle texture.  Otherwise you'll have the option to set the texture offset and scale.  Of course, for shapes with no area (ray, line, segment) the texture will be ignored.
 
 ## Demo
 There are two demo scenes in the project.  One is to demo the color setting and all possible collision shapes.  The other is to demo textures and the shapes that can support textures.  To see the demos, just clone the repository and open the project.  Searching the File System for "shape" and you'll easily see the demo scenes.
